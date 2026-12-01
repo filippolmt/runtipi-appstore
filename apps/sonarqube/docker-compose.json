@@ -4,7 +4,7 @@
   "services": [
     {
       "name": "sonarqube",
-      "image": "mc1arke/sonarqube-with-community-branch-plugin:26.10.0.133078-community",
+      "image": "mc1arke/sonarqube-with-community-branch-plugin:26.11.0.134175-community",
       "isMain": true,
       "internalPort": 9000,
       "dependsOn": {
