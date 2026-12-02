@@ -97,10 +97,6 @@
           "value": "${N8N_NODE_FUNCTION_ALLOW_EXTERNAL}"
         },
         {
-          "key": "OFFLOAD_MANUAL_EXECUTIONS_TO_WORKERS",
-          "value": "true"
-        },
-        {
           "key": "N8N_RUNNERS_MODE",
           "value": "external"
         },
