@@ -75,18 +75,10 @@
       "env_variable": "N8N_TEMPLATES_ENABLED",
       "default": "true",
       "hint": "Show workflow templates in the UI (true/false)"
-    },
-    {
-      "type": "text",
-      "label": "Allowed External Modules",
-      "required": false,
-      "env_variable": "N8N_NODE_FUNCTION_ALLOW_EXTERNAL",
-      "default": "*",
-      "hint": "External npm modules allowed in Code nodes. Use * for all, or comma-separated list (e.g. moment,lodash,axios)"
     }
   ],
   "supported_architectures": ["arm64", "amd64"],
   "created_at": 1691943801422,
-  "updated_at": 1796234330567,
+  "updated_at": 1796234931534,
   "min_tipi_version": "4.5.0"
 }

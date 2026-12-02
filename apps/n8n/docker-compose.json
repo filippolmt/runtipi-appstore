@@ -69,10 +69,6 @@
           "value": "${N8N_REDIS_PASSWORD}"
         },
         {
-          "key": "NODE_FUNCTION_ALLOW_BUILTIN",
-          "value": "*"
-        },
-        {
           "key": "N8N_PROXY_HOPS",
           "value": "1"
         },
@@ -93,10 +89,6 @@
           "value": "${N8N_TEMPLATES_ENABLED}"
         },
         {
-          "key": "NODE_FUNCTION_ALLOW_EXTERNAL",
-          "value": "${N8N_NODE_FUNCTION_ALLOW_EXTERNAL}"
-        },
-        {
           "key": "N8N_RUNNERS_MODE",
           "value": "external"
         },
@@ -107,10 +99,6 @@
         {
           "key": "N8N_RUNNERS_AUTH_TOKEN",
           "value": "${N8N_RUNNERS_AUTH_TOKEN}"
-        },
-        {
-          "key": "N8N_NATIVE_PYTHON_RUNNER",
-          "value": "true"
         }
       ],
       "dependsOn": {
@@ -126,7 +114,14 @@
           "hostPath": "${APP_DATA_DIR}/data/n8n",
           "containerPath": "/home/node/.n8n"
         }
-      ]
+      ],
+      "healthCheck": {
+        "test": "node -e \"fetch('http://127.0.0.1:5678/healthz').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))\"",
+        "interval": "10s",
+        "timeout": "5s",
+        "retries": 6,
+        "startPeriod": "120s"
+      }
     },
     {
       "name": "n8n-worker",
@@ -182,16 +177,8 @@
           "value": "${N8N_REDIS_PASSWORD}"
         },
         {
-          "key": "NODE_FUNCTION_ALLOW_BUILTIN",
-          "value": "*"
-        },
-        {
           "key": "GENERIC_TIMEZONE",
           "value": "${N8N_GENERIC_TIMEZONE}"
-        },
-        {
-          "key": "NODE_FUNCTION_ALLOW_EXTERNAL",
-          "value": "${N8N_NODE_FUNCTION_ALLOW_EXTERNAL}"
         },
         {
           "key": "N8N_RUNNERS_MODE",
@@ -206,13 +193,13 @@
           "value": "${N8N_RUNNERS_AUTH_TOKEN}"
         },
         {
-          "key": "N8N_NATIVE_PYTHON_RUNNER",
+          "key": "QUEUE_HEALTH_CHECK_ACTIVE",
           "value": "true"
         }
       ],
       "dependsOn": {
         "n8n": {
-          "condition": "service_started"
+          "condition": "service_healthy"
         },
         "n8n-db": {
           "condition": "service_healthy"
@@ -226,7 +213,14 @@
           "hostPath": "${APP_DATA_DIR}/data/n8n",
           "containerPath": "/home/node/.n8n"
         }
-      ]
+      ],
+      "healthCheck": {
+        "test": "node -e \"fetch('http://127.0.0.1:5678/healthz').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))\"",
+        "interval": "10s",
+        "timeout": "5s",
+        "retries": 6,
+        "startPeriod": "120s"
+      }
     },
     {
       "name": "n8n-db",
@@ -305,11 +299,15 @@
         {
           "key": "N8N_RUNNERS_AUTH_TOKEN",
           "value": "${N8N_RUNNERS_AUTH_TOKEN}"
+        },
+        {
+          "key": "GENERIC_TIMEZONE",
+          "value": "${N8N_GENERIC_TIMEZONE}"
         }
       ],
       "dependsOn": {
         "n8n-worker": {
-          "condition": "service_started"
+          "condition": "service_healthy"
         }
       },
       "healthCheck": {
