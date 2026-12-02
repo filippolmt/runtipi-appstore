@@ -32,6 +32,7 @@ Schemas: `@apps/app-info-schema.json` (config) and `@apps/dynamic-compose-schema
 - **Service names**: prefix with app-id (e.g., `n8n-db`, `twenty-redis`)
 - **Random form fields**: must NOT have `required: true`
 - **New apps**: add a `customManager` entry in `renovate.json` (skip for `version: "latest"`)
+- **Major updates**: judge a Renovate major PR or an upgrade's compatibility with `/review-major-update`; a sub-agent doing that research gets the skill named in its brief
 - **Renovate exceptions**: before editing an app's `renovate.json` entries, read `apps/<app-id>/CLAUDE.md` if it exists
 - **Validate**: run `/verify` before committing
 
