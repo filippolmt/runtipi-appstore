@@ -47,7 +47,7 @@
     },
     {
       "name": "netbird-server",
-      "image": "netbirdio/netbird-server:0.84.0",
+      "image": "netbirdio/netbird-server:0.84.1",
       "addToMainNetwork": true,
       "addPorts": [
         {
