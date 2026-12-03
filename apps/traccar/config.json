@@ -9,7 +9,7 @@
   "categories": ["utilities"],
   "description": "Traccar is an open-source GPS tracking platform with web UI, device protocol support, and alerting.",
   "tipi_version": 17,
-  "version": "6.18.0",
+  "version": "6.18.1",
   "source": "https://github.com/traccar/traccar-docker",
   "website": "https://www.traccar.org/",
   "exposable": true,
