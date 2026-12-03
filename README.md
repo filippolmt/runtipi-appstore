@@ -44,7 +44,7 @@ A curated collection of self-hosted applications for [Runtipi](https://runtipi.i
 | <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/rsshub/metadata/logo.jpg" width="24" height="24"> | [RSSHub](https://github.com/DIYgod/RSSHub) | Everything is RSSible with RSSHub | 2026-12-03 | 8223 | `amd64` `arm64` |
 | <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/singbox/metadata/logo.jpg" width="24" height="24"> | [sing-box](https://github.com/SagerNet/sing-box) | Universal proxy platform for bypassing network restrictions | v1.14.6 | 8081 | `amd64` `arm64` |
 | <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/telegram-find-prices/metadata/logo.jpg" width="24" height="24"> | [Telegram Find Prices](https://github.com/filippolmt/telegram-find-prices) | Telegram bot that watches channels for product price offers | 1.3.0 | 8096 | `amd64` `arm64` |
-| <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/traccar/metadata/logo.jpg" width="24" height="24"> | [Traccar](https://github.com/traccar/traccar-docker) | GPS tracking platform | 6.18.0 | 8082 | `arm64` `amd64` |
+| <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/traccar/metadata/logo.jpg" width="24" height="24"> | [Traccar](https://github.com/traccar/traccar-docker) | GPS tracking platform | 6.18.1 | 8082 | `arm64` `amd64` |
 
 ### 📦 ai
 
