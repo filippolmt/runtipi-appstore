@@ -11,11 +11,11 @@
   "source": "https://github.com/SagerNet/sing-box",
   "website": "https://sing-box.sagernet.org/",
   "version": "v1.14.8",
-  "tipi_version": 29,
+  "tipi_version": 30,
   "supported_architectures": ["amd64", "arm64"],
   "dynamic_config": false,
   "min_tipi_version": "4.5.0",
   "form_fields": [],
   "created_at": 1739628000000,
-  "updated_at": 1795833656619
+  "updated_at": 1796551770195
 }
