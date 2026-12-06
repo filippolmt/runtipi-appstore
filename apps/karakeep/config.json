@@ -9,7 +9,7 @@
   "categories": ["utilities"],
   "description": "Karakeep is a self-hosted bookmark manager for saving links, notes, and images. It includes full-text search, automatic content fetching, and optional AI-powered tagging.",
   "tipi_version": 14,
-  "version": "0.35.0",
+  "version": "0.36.0",
   "source": "https://github.com/karakeep-app/karakeep",
   "website": "https://karakeep.app/",
   "exposable": true,
