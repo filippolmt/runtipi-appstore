@@ -4,7 +4,7 @@
   "services": [
     {
       "name": "paperclip",
-      "image": "ghcr.io/paperclipai/paperclip:2026.1202.0",
+      "image": "ghcr.io/paperclipai/paperclip:2026.1207.0",
       "isMain": true,
       "internalPort": 3100,
       "environment": [
