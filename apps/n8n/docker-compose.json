@@ -4,7 +4,7 @@
   "services": [
     {
       "name": "n8n",
-      "image": "n8nio/n8n:3.4.5",
+      "image": "n8nio/n8n:3.5.5",
       "isMain": true,
       "internalPort": 5678,
       "environment": [
@@ -125,7 +125,7 @@
     },
     {
       "name": "n8n-worker",
-      "image": "n8nio/n8n:3.4.5",
+      "image": "n8nio/n8n:3.5.5",
       "command": "worker",
       "environment": [
         {
@@ -290,7 +290,7 @@
     },
     {
       "name": "n8n-worker-task-runner",
-      "image": "n8nio/runners:3.4.5",
+      "image": "n8nio/runners:3.5.5",
       "environment": [
         {
           "key": "N8N_RUNNERS_TASK_BROKER_URI",
