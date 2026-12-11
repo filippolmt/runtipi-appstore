@@ -4,7 +4,7 @@
   "services": [
     {
       "name": "rss-bridge",
-      "image": "rssbridge/rss-bridge:latest@sha256:36ccdcff16ca43cf1eb61e8fa277b820c03468070ee5a7c2c5010646a32124dd",
+      "image": "rssbridge/rss-bridge:latest@sha256:aa26b82f9e72c6a450b66bc5f9a0f7c900bb05cdec2dc5481aaba07a66dbcdca",
       "isMain": true,
       "internalPort": 80,
       "volumes": [
