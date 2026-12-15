@@ -91,7 +91,7 @@
     },
     {
       "name": "netbird-dashboard",
-      "image": "netbirdio/dashboard:v2.101.0",
+      "image": "netbirdio/dashboard:v2.102.1",
       "isMain": true,
       "internalPort": 80,
       "dependsOn": {
