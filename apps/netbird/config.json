@@ -12,7 +12,7 @@
   "source": "https://github.com/netbirdio/netbird",
   "website": "https://netbird.io",
   "version": "v2.102.1",
-  "tipi_version": 34,
+  "tipi_version": 35,
   "supported_architectures": ["amd64", "arm64"],
   "dynamic_config": true,
   "min_tipi_version": "4.5.0",
@@ -48,5 +48,5 @@
     }
   ],
   "created_at": 1788297423499,
-  "updated_at": 1797395604811
+  "updated_at": 1797539752243
 }
