@@ -11,7 +11,7 @@
   "author": "NetBird",
   "source": "https://github.com/netbirdio/netbird",
   "website": "https://netbird.io",
-  "version": "v2.102.1",
+  "version": "v2.103.1",
   "tipi_version": 35,
   "supported_architectures": ["amd64", "arm64"],
   "dynamic_config": true,
