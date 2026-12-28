@@ -16,7 +16,7 @@
   "dynamic_config": true,
   "supported_architectures": ["amd64", "arm64"],
   "created_at": 1798445617322,
-  "updated_at": 1798447667115,
+  "updated_at": 1798448226809,
   "min_tipi_version": "4.5.0",
   "form_fields": [
     {
@@ -64,11 +64,21 @@
       "hint": "Choose Cloudflare only if all traffic reaches the app through Cloudflare and the open port is disabled: otherwise visitors can forge their address."
     },
     {
-      "type": "boolean",
+      "type": "text",
       "label": "AI assistant connection (MCP)",
       "required": false,
-      "default": false,
+      "default": "0",
       "env_variable": "OPENGYM_MCP",
+      "options": [
+        {
+          "label": "Off",
+          "value": "0"
+        },
+        {
+          "label": "On",
+          "value": "1"
+        }
+      ],
       "hint": "Shows the MCP address in the app and lets assistants such as Claude and ChatGPT connect by signing in to openGym. Their web and phone apps need the app exposed on a public HTTPS domain."
     }
   ]
