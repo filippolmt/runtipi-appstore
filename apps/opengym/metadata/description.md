@@ -30,6 +30,15 @@ Before disabling **Password sign-in**, make sure every profile, including the ad
 - **Trusted proxy addresses** covers the usual Docker networks. Narrow it to the Runtipi network, or change it if yours is outside `172.16.0.0/12`.
 - **Behind Cloudflare**, set **Visitor address source** to Cloudflare. Otherwise its visitors share one sign-in limit.
 
+## AI Assistants (MCP)
+
+openGym can give an AI assistant access to your plans and workouts at `https://<your domain>/mcp`. Enable **AI assistant connection (MCP)**, then choose one:
+
+- **Claude or ChatGPT on the web and phone:** add the address as a custom connector and sign in to openGym. The app must be reachable from the internet over HTTPS.
+- **Local clients such as Claude Code:** create a token in **Settings > Integrations > API tokens** and send it as `Authorization: Bearer ogt_...`. This also works on a LAN address.
+
+You choose what each assistant can see or change, and can revoke it in the same settings. Disabling the option hides the address and stops new sign-ins, but tokens already issued keep working until they expire or you revoke them.
+
 ## Data
 
 Everything is stored in `data` inside the app data folder, including profiles, workouts, uploads and the session key. Back up that folder.

@@ -237,7 +237,7 @@
       "groupName": "netbird"
     },
     {
-      "matchPackageNames": ["ghcr.io/duartesantos8/opengym-web", "ghcr.io/duartesantos8/opengym-api"],
+      "matchPackageNames": ["ghcr.io/duartesantos8/opengym-web", "ghcr.io/duartesantos8/opengym-api", "ghcr.io/duartesantos8/opengym-mcp"],
       "groupName": "opengym"
     },
     {
