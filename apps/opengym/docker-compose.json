@@ -18,6 +18,14 @@
           "value": "opengym-api"
         },
         {
+          "key": "MCP_BACKEND",
+          "value": "opengym-mcp"
+        },
+        {
+          "key": "MCP_PORT",
+          "value": "310${OPENGYM_MCP:-0}"
+        },
+        {
           "key": "REAL_IP_FROM",
           "value": "${OPENGYM_REAL_IP_FROM}"
         },
@@ -58,12 +66,39 @@
         {
           "key": "INVITE_ONLY",
           "value": "${OPENGYM_INVITE_ONLY:-false}"
+        },
+        {
+          "key": "MCP",
+          "value": "${OPENGYM_MCP:-0}"
         }
       ],
       "volumes": [
         {
           "hostPath": "${APP_DATA_DIR}/data",
           "containerPath": "/data"
+        }
+      ]
+    },
+    {
+      "name": "opengym-mcp",
+      "image": "ghcr.io/duartesantos8/opengym-mcp:1.4.7",
+      "dependsOn": {
+        "opengym-api": {
+          "condition": "service_started"
+        }
+      },
+      "environment": [
+        {
+          "key": "MCP_PORT",
+          "value": "3101"
+        },
+        {
+          "key": "OPENGYM_API_URL",
+          "value": "http://opengym-api:3000"
+        },
+        {
+          "key": "ORIGIN",
+          "value": "${APP_PROTOCOL:-http}://${APP_DOMAIN}"
         }
       ]
     }
