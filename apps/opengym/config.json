@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schemas.runtipi.io/v2/app-info.json",
+  "name": "openGym",
+  "id": "opengym",
+  "available": true,
+  "short_desc": "Gym and body-weight tracker with routines, progress and muscle maps",
+  "author": "DuarteSantos8",
+  "port": 8084,
+  "categories": ["utilities"],
+  "description": "openGym is a self-hosted gym and body-weight tracker. Plan routines, log workouts, follow your progress and see which muscles are trained, with passkey sign-in, offline support, sync across devices and imports from Strong, Hevy and FitNotes.",
+  "tipi_version": 1,
+  "version": "1.4.7",
+  "source": "https://github.com/DuarteSantos8/openGym",
+  "website": "https://opengym.ch",
+  "exposable": true,
+  "dynamic_config": true,
+  "supported_architectures": ["amd64", "arm64"],
+  "created_at": 1798445617322,
+  "updated_at": 1798445617322,
+  "min_tipi_version": "4.5.0",
+  "form_fields": [
+    {
+      "type": "boolean",
+      "label": "Password sign-in",
+      "required": false,
+      "default": true,
+      "env_variable": "OPENGYM_PASSWORD_LOGIN",
+      "hint": "Needed to create a profile over plain http://IP:port, where browsers block passkeys. Before disabling it, every profile that has only a password must add a passkey, or it is locked out."
+    },
+    {
+      "type": "boolean",
+      "label": "Invite only",
+      "required": false,
+      "default": false,
+      "env_variable": "OPENGYM_INVITE_ONLY",
+      "hint": "Require an invite code for new profiles. Create your own profile first, then enable this."
+    },
+    {
+      "type": "text",
+      "label": "Trusted proxy addresses",
+      "required": false,
+      "env_variable": "OPENGYM_REAL_IP_FROM",
+      "regex": "^(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)(\\.(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)){3}(/(3[0-2]|[12]?\\d))?( (25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)(\\.(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)){3}(/(3[0-2]|[12]?\\d))?)*$",
+      "pattern_error": "Space-separated IPv4 addresses or CIDR ranges, e.g. 172.18.0.0/16",
+      "hint": "IPv4 addresses or ranges allowed to report the visitor address, so sign-in limits count per visitor. The default covers the usual Docker networks. Anyone connecting from them directly can forge their address: when the app is exposed, disable the open port. Use 127.0.0.1 to trust no proxy.",
+      "default": "172.16.0.0/12"
+    },
+    {
+      "type": "text",
+      "label": "Visitor address source",
+      "required": false,
+      "default": "remote_addr",
+      "env_variable": "OPENGYM_VISITOR_IP",
+      "options": [
+        {
+          "label": "Runtipi (default)",
+          "value": "remote_addr"
+        },
+        {
+          "label": "Cloudflare",
+          "value": "http_cf_connecting_ip"
+        }
+      ],
+      "hint": "Choose Cloudflare only if all traffic reaches the app through Cloudflare and the open port is disabled: otherwise visitors can forge their address."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://schemas.runtipi.io/v2/dynamic-compose.json",
+  "schemaVersion": 2,
+  "services": [
+    {
+      "name": "opengym",
+      "image": "ghcr.io/duartesantos8/opengym-web:1.4.7",
+      "isMain": true,
+      "internalPort": 80,
+      "dependsOn": {
+        "opengym-api": {
+          "condition": "service_started"
+        }
+      },
+      "environment": [
+        {
+          "key": "BACKEND",
+          "value": "opengym-api"
+        },
+        {
+          "key": "REAL_IP_FROM",
+          "value": "${OPENGYM_REAL_IP_FROM}"
+        },
+        {
+          "key": "CF_CONNECTING_IP",
+          "value": "$$${OPENGYM_VISITOR_IP:-remote_addr}"
+        }
+      ]
+    },
+    {
+      "name": "opengym-api",
+      "image": "ghcr.io/duartesantos8/opengym-api:1.4.7",
+      "environment": [
+        {
+          "key": "DATA_DIR",
+          "value": "/data"
+        },
+        {
+          "key": "RP_ID",
+          "value": "${APP_HOST}"
+        },
+        {
+          "key": "ORIGIN",
+          "value": "${APP_PROTOCOL:-http}://${APP_DOMAIN}"
+        },
+        {
+          "key": "TRUST_PROXY",
+          "value": "1"
+        },
+        {
+          "key": "FIRST_USER_ADMIN",
+          "value": "1"
+        },
+        {
+          "key": "PASSWORD_LOGIN",
+          "value": "${OPENGYM_PASSWORD_LOGIN:-true}"
+        },
+        {
+          "key": "INVITE_ONLY",
+          "value": "${OPENGYM_INVITE_ONLY:-false}"
+        }
+      ],
+      "volumes": [
+        {
+          "hostPath": "${APP_DATA_DIR}/data",
+          "containerPath": "/data"
+        }
+      ]
+    }
+  ]
+}

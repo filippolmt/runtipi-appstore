@@ -1,6 +1,6 @@
 # Tipi App Store ⛺
 
-![Apps](https://img.shields.io/badge/apps-22-blue)
+![Apps](https://img.shields.io/badge/apps-23-blue)
 ![Categories](https://img.shields.io/badge/categories-6-green)
 
 A curated collection of self-hosted applications for [Runtipi](https://runtipi.io/).
@@ -39,6 +39,7 @@ A curated collection of self-hosted applications for [Runtipi](https://runtipi.i
 | <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/kitchenowl/metadata/logo.jpg" width="24" height="24"> | [KitchenOwl](https://github.com/TomBursch/kitchenowl) | Self-hosted grocery list and recipe manager | v0.9.1 | 8080 | `arm64` `amd64` |
 | <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/mailpit/metadata/logo.jpg" width="24" height="24"> | [Mailpit](https://github.com/axllent/mailpit) | Email testing sandbox | v1.35.1 | 8025 | `arm64` `amd64` |
 | <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/nginx/metadata/logo.jpg" width="24" height="24"> | [Nginx](https://github.com/nginx/nginx) | Open-source simple and fast web server. | 1.31.11 | 8754 | `arm64` `amd64` |
+| <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/opengym/metadata/logo.jpg" width="24" height="24"> | [openGym](https://github.com/DuarteSantos8/openGym) | Gym and body-weight tracker with routines, progress and muscle maps | 1.4.7 | 8084 | `amd64` `arm64` |
 | <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/puter/metadata/logo.jpg" width="24" height="24"> | [Puter](https://github.com/HeyPuter/puter) | Self-hosted cloud computer | 26.10.1 | 4100 | `arm64` `amd64` |
 | <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/rss-bridge/metadata/logo.jpg" width="24" height="24"> | [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge) | Generate RSS feeds for websites that don't have one | latest | 3001 | `arm64` `amd64` |
 | <img src="https://raw.githubusercontent.com/filippolmt/runtipi-appstore/main/apps/rsshub/metadata/logo.jpg" width="24" height="24"> | [RSSHub](https://github.com/DIYgod/RSSHub) | Everything is RSSible with RSSHub | 2026-12-28 | 8223 | `amd64` `arm64` |
