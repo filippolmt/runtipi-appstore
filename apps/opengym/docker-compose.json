@@ -19,7 +19,11 @@
         },
         {
           "key": "REAL_IP_FROM",
-          "value": "${OPENGYM_REAL_IP_FROM:-172.16.0.0/12}"
+          "value": "${OPENGYM_REAL_IP_FROM}"
+        },
+        {
+          "key": "CF_CONNECTING_IP",
+          "value": "$$${OPENGYM_VISITOR_IP:-remote_addr}"
         }
       ]
     },
@@ -38,10 +42,6 @@
         {
           "key": "ORIGIN",
           "value": "${APP_PROTOCOL:-http}://${APP_DOMAIN}"
-        },
-        {
-          "key": "RP_NAME",
-          "value": "openGym"
         },
         {
           "key": "TRUST_PROXY",

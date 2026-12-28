@@ -20,7 +20,15 @@ Browsers allow passkeys only over HTTPS, so expose the app on a domain to use th
 
 openGym accepts sign-in from one address only: the domain when the app is exposed, otherwise `IP:port`. To use a Runtipi local domain instead, disable the open port.
 
-Choose the final address before people register. Passkeys are bound to the hostname, so changing it invalidates them. Before a change, have everyone set a password in **Settings > Account**: they can then sign in at the new address and add a new passkey.
+Choose the final address before people register. Passkeys are bound to the hostname, so changing it invalidates them. Before a change, keep **Password sign-in** enabled and have everyone set a password in **Settings > Account**: they can then sign in at the new address and add a new passkey.
+
+Before disabling **Password sign-in**, make sure every profile, including the administrator, has a passkey. A profile that has only a password is locked out.
+
+## Exposing the App
+
+- **Disable the open port.** Anyone who reaches it from a trusted Docker range can forge their address and avoid the per-address sign-in limit. The limit per profile still applies.
+- **Trusted proxy addresses** covers the usual Docker networks. Narrow it to the Runtipi network, or change it if yours is outside `172.16.0.0/12`.
+- **Behind Cloudflare**, set **Visitor address source** to Cloudflare. Otherwise its visitors share one sign-in limit.
 
 ## Data
 
