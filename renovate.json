@@ -112,6 +112,13 @@
     },
     {
       "customType": "regex",
+      "managerFilePatterns": ["apps/opengym/config.json"],
+      "matchStrings": ["\"version\":\\s*\"(?<currentValue>[^\"]+)\""],
+      "depNameTemplate": "ghcr.io/duartesantos8/opengym-web",
+      "datasourceTemplate": "docker"
+    },
+    {
+      "customType": "regex",
       "managerFilePatterns": ["apps/rsshub/config.json"],
       "matchStrings": ["\"version\":\\s*\"(?<currentValue>[^\"]+)\""],
       "depNameTemplate": "diygod/rsshub",
@@ -228,6 +235,10 @@
     {
       "matchPackageNames": ["netbirdio/netbird-server", "netbirdio/dashboard"],
       "groupName": "netbird"
+    },
+    {
+      "matchPackageNames": ["ghcr.io/duartesantos8/opengym-web", "ghcr.io/duartesantos8/opengym-api"],
+      "groupName": "opengym"
     },
     {
       "matchFileNames": ["apps/**"],

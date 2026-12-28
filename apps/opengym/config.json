@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schemas.runtipi.io/v2/app-info.json",
+  "name": "openGym",
+  "id": "opengym",
+  "available": true,
+  "short_desc": "Gym and body-weight tracker with routines, progress and muscle maps",
+  "author": "DuarteSantos8",
+  "port": 8084,
+  "categories": ["utilities"],
+  "description": "openGym is a self-hosted gym and body-weight tracker. Plan routines, log workouts, follow your progress and see which muscles are trained, with passkey sign-in, offline support, sync across devices and imports from Strong, Hevy and FitNotes.",
+  "tipi_version": 1,
+  "version": "1.4.7",
+  "source": "https://github.com/DuarteSantos8/openGym",
+  "website": "https://opengym.ch",
+  "exposable": true,
+  "dynamic_config": true,
+  "supported_architectures": ["amd64", "arm64"],
+  "created_at": 1798445215794,
+  "updated_at": 1798445215794,
+  "min_tipi_version": "4.5.0",
+  "form_fields": [
+    {
+      "type": "boolean",
+      "label": "Password sign-in",
+      "required": false,
+      "default": true,
+      "env_variable": "OPENGYM_PASSWORD_LOGIN",
+      "hint": "Needed to create a profile over plain http://IP:port, where browsers block passkeys. Disable it to allow only passkeys over HTTPS."
+    },
+    {
+      "type": "boolean",
+      "label": "Invite only",
+      "required": false,
+      "default": false,
+      "env_variable": "OPENGYM_INVITE_ONLY",
+      "hint": "Require an invite code for new profiles. Create your own profile first, then enable this."
+    },
+    {
+      "type": "text",
+      "label": "Trusted proxy addresses",
+      "required": false,
+      "placeholder": "172.16.0.0/12",
+      "env_variable": "OPENGYM_REAL_IP_FROM",
+      "regex": "^[0-9A-Fa-f.:/]+( [0-9A-Fa-f.:/]+)*$",
+      "pattern_error": "Space-separated IP addresses or CIDR ranges, e.g. 172.18.0.0/16",
+      "hint": "Optional. Space-separated IPs or CIDR ranges of the reverse proxy, so sign-in limits count per visitor. Change it if the Runtipi Docker network is outside 172.16.0.0/12."
+    }
+  ]
+}
